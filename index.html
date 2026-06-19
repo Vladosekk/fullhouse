@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fullhouse мебель | Современный дизайн</title>
+  <!-- Подключаем шрифты и CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">FULLHOUSE</a>
+      <nav class="nav">
+        <a href="#process">Процесс</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__badge">КОРПУСНАЯ МЕБЕЛЬ НА ЗАКАЗ</span>
+          <h1 class="hero__title">Для Вашего дома</h1>
+          <p class="hero__desc">Реализуем не просто красивую мебель, а тщательно продуманные инженерные решения для вашего комфорта.</p>
+          <p class="hero__sub">Студия оказывает услуги полного цикла от проектирования до монтажа готовой мебели.</p>
+          <a href="#contact" class="btn btn-primary hero__btn">Оставить заявку</a>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__card-decor">
+            <div class="decor-circle"></div>
+            <div class="decor-circle"></div>
+            <div class="decor-circle"></div>
+          </div>
+          <div class="hero__image-placeholder">
+            <span>✨</span>
+            <p>Ваша новая мебель</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Процесс работы -->
+    <section class="process" id="process">
+      <div class="container">
+        <h2 class="section-title">С чего начинается работа над вашим проектом</h2>
+        <div class="steps">
+          <div class="step-card" style="--delay: 0.1s">
+            <div class="step-number">1</div>
+            <h3>Первая встреча</h3>
+            <p>Приглашаем вас в наш шоурум, чтобы обсудить проект, вы расскажете свои пожелания, а мы сразу предложим решения</p>
+          </div>
+          <div class="step-card" style="--delay: 0.3s">
+            <div class="step-number">2</div>
+            <h3>Составим смету</h3>
+            <p>Мы за прозрачные отношения в работе. Покажем смету перед началом работ, и подберем варианты под ваш бюджет</p>
+          </div>
+          <div class="step-card" style="--delay: 0.5s">
+            <div class="step-number">3</div>
+            <h3>Подпишем договор</h3>
+            <p>Подпишем договор, в котором обозначим условия и возьмем ответственность за результат на себя. Мы отвечаем своим именем и репутацией.</p>
+          </div>
+          <div class="step-card" style="--delay: 0.7s">
+            <div class="step-number">4</div>
+            <h3>Обозначим сроки</h3>
+            <p>После подписания документов и утверждения всех деталей предоставим график работ и закрепим за вами личного менеджера</p>
+          </div>
+        </div>
+        <div class="process__cta">
+          <p class="process__cta-text">После этих шагов мы начинаем работу над вашей новой мебелью.</p>
+          <p class="process__cta-sub">Давайте вместе создадим мебель Вашей мечты</p>
+          <a href="#contact" class="btn btn-secondary">Оставить заявку</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты / форма -->
+    <section class="contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <h2 class="section-title">Оставить заявку или получить консультацию</h2>
+          <p class="contact__desc">Вы можете связаться с нами любым доступным методом:</p>
+          <div class="contact__address">
+            <p><strong>Мебельный центр «КРИСТАЛЛ»</strong></p>
+            <p>г. Москва, ул. Марксистская, 38</p>
+            <a href="#" class="btn btn-outline">На карте</a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" placeholder="Алексей" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" placeholder="+7 (999) 000-00-00" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" rows="3" placeholder="Расскажите о вашем проекте..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Отправить заявку</button>
+          <p class="form__note">Мы свяжемся с вами в ближайшее время</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 Fullhouse-mebel.ru — Мебель на всю квартиру под ключ!</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
